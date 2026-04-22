@@ -1,4 +1,4 @@
-Mt project implements a fully functional 16-Bit Arithmetic Logic Unit (ALU) using Verilog HDL. The ALU is a fundamental building block of any processor and is responsible for performing arithmetic and logical operations on binary data.
+My project implements a fully functional 16-Bit Arithmetic Logic Unit (ALU) using Verilog HDL. The ALU is a fundamental building block of any processor and is responsible for performing arithmetic and logical operations on binary data.
 The design is modular, scalable, and suitable for integration into larger systems such as a RISC-V processor, microcontroller, or custom CPU architecture.
 It supporst the following features :-
                 Parameterized data width (default: 32-bit)
